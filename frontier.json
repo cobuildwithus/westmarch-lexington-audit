@@ -1,0 +1,12 @@
+{
+  "slug": "lexington-audit",
+  "nodeId": "lexington-audit",
+  "title": "Lexington spending audit",
+  "shortLabel": "Lexington audit",
+  "question": "Where does Lexington's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-lexington-audit",
+  "benchmarkToolsSha": null
+}
